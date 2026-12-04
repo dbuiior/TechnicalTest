@@ -1,0 +1,6 @@
+Asumption:
+1) On the first task we want to fully insert the data from both files, so i decided to use full outer join to insert all of the data from both files
+
+Step by Step to run the code: 
+1) You'll need to run the CombinedData.py script, and then you will obtain new csv files which is the result of the full outer join
+
