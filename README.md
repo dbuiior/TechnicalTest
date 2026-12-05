@@ -9,6 +9,9 @@ Step by Step to run the code:
 3) Finally we can see the data in the csv files
 
 
+CHAT_SUMMARY.md contains summary of the conversation between me and antigravity ai regarding the following tasks
+
+
 
 
 

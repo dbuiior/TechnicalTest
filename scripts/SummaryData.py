@@ -13,7 +13,6 @@ res = df_merge_data.groupby("cabang").agg(
     jumlah_prospek=("nik_prospek", "count"),
     jumlah_polis=("no_polis", "count"),
     total_premi=("premi", "sum")
-    
 ).reset_index()
 
 res['rasio_konversi'] = (res["jumlah_polis"] / res["jumlah_prospek"].replace(0, pd.NA))
