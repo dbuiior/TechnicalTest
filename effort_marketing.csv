@@ -1,0 +1,461 @@
+id_aktivitas,tanggal,nama_marketing,cabang,nama_prospek,nik_prospek,jenis_aktivitas,status_prospek
+ACT-0001,2026-09-01,Siti Rahmawati,Bandung,Kartika Halim,9900368887382058,Kunjungan,Baru
+ACT-0002,2026-09-01,Agus Pratama,Jakarta Sudirman,Oki Kurniawan,9900831656671073,Kunjungan,Baru
+ACT-0003,2026-09-01,Budi Santosa,Surabaya,Wahyu Ramadhan,9900243648437771,Kunjungan,Baru
+ACT-0004,2026-09-01,Andi Siregar,Medan,Zahra Tanjung,9900573544806124,Kunjungan,Baru
+ACT-0005,2026-09-02,Lina Kusuma,Surabaya,Mega Hidayat,9900461125371746,Kunjungan,Baru
+ACT-0006,2026-09-02,Lina Kusuma,Surabaya,Nanda Halim,9900588623914524,Kunjungan,Baru
+ACT-0007,2026-09-03,Fajar Nugroho,Surabaya,Hana Prasetyo,9900109543884649,Telepon,Baru
+ACT-0008,2026-09-03,Budi Santoso,Jakarta Sudirman,Utami Sihombing,9900540129213697,Telepon,Baru
+ACT-0009,2026-09-03,Andi Siregar,Medan,Zahra Tanjung,9900573544806124,Presentasi,Follow Up
+ACT-0010,2026-09-04,Budi Santosa,Surabaya,Joko Wijaya,9900228154747574,Kunjungan,Baru
+ACT-0011,2026-09-04,Lina Kusuma,Surabaya,Sari Pane,9900872383693587,Telepon,Baru
+ACT-0012,2026-09-04,Budi Santoso,Jakarta Sudirman,Taufik Nasution,9900552249906969,Kunjungan,Baru
+ACT-0013,2026-09-05,Irwan Saputra,Makassar,Bayu Kurniawan,9900017542577734,Kunjungan,Baru
+ACT-0014,2026-09-05,Agus Pratama,Jakarta Sudirman,Galih Tanjung,9900953508450906,Telepon,Baru
+ACT-0015,2026-09-05,Rina Wulandari,Jakarta Sudirman,Indra Setiawan,9900266054590511,Kunjungan,Baru
+ACT-0016,2026-09-05,Andi Siregar,Medan,Mega Setiawan,9900785546787274,Telepon,Baru
+ACT-0017,2026-09-05,Budi Santosa,Surabaya,Wahyu Ramadhan,9900243648437771,Telepon,Pending
+ACT-0018,2026-09-06,Budi Santosa,Surabaya,Gilang Wijaya,9900444557050589,Telepon,Baru
+ACT-0019,06/09/2026,Budi Santosa,Surabaya,Joko Wijaya,9900228154747574,Follow Up,Follow Up
+ACT-0020,2026-09-06,Agus Pratama,Jakarta Sudirman,Oki Kurniawan,9900831656671073,Presentasi,Follow Up
+ACT-0068,2026-09-15,Budi Santosa,Surabaya,Joko Ramadhan,9900606440017890,Presentasi,Terbit Polis
+ACT-0021,2026-09-06,BUDI SANTOSO,Jakarta Sudirman,Zahra Ramadhan,9900528505195269,Kunjungan,Baru
+ACT-0022,2026-09-07,Fajar Nugroho,Surabaya,Eko Purnamasari,9900993207739380,Kunjungan,Baru
+ACT-0023,2026-09-07,Rina Wulandari,Jakarta Sudirman,Putri Hidayat,9900502924994028,Telepon,Baru
+ACT-0024,08/09/2026,Lina Kusuma,Surabaya,Bella Pane,9900928956694020,Kunjungan,Baru
+ACT-0025,2026-09-08,Maria  Simanjuntak,Medan,Gilang Kurniawan,9900521259933250,Kunjungan,Baru
+ACT-0026,2026-09-08,Budi Santosa,Surabaya,Joko Ramadhan,9900606440017890,Kunjungan,Baru
+ACT-0027,2026-09-08,Lina Kusuma,Surabaya,Mega Hidayat,9900461125371746,Follow Up,Follow Up
+ACT-0028,08/09/2026,Lina Kusuma,Surabaya,Sari Pane,9900872383693587,Follow Up,Pending
+ACT-0029,08/09/2026,Budi Santoso,Jakarta Sudirman,Utami Sihombing,9900540129213697,Presentasi,Terbit Polis
+ACT-0030,2026-09-09,Hendra Gunawan,Bandung,Citra Tanjung,9900420662666002,Kunjungan,Baru
+ACT-0031,2026-09-09,Agus Pratama,Jakarta Sudirman,Galih Tanjung,9900953508450906,Presentasi,Follow Up
+ACT-0032,2026-09-09,Siti Rahmawati,Bandung,Kartika Halim,9900368887382058,Follow Up,Follow Up
+ACT-0033,2026-09-09,Fajar Nugroho,Surabaya,Oki Anggraini,9900819115155131,Telepon,Baru
+ACT-0034,2026-09-09,Hendra Gunawan ,Bandung,Sari Hidayat,9900118959580857,Kunjungan,Baru
+ACT-0035,2026-09-10,Lina Kusuma,Surabaya,Bella Pane,9900928956694020,Kunjungan,Follow Up
+ACT-0036,2026-09-10,Fajar Nugroho,Surabaya,Eko Purnamasari,9900993207739380,Follow Up,Terbit Polis
+ACT-0037,2026-09-10,Irwan Saputra,Makassar,Nanda Wijaya,9900512359933803,Kunjungan,Baru
+ACT-0038,2026-09-10,Agus Pratama,Jakarta Sudirman,Oki Kurniawan,9900831656671073,Telepon,Follow Up
+ACT-0039,2026-09-10,Andi Siregar,Medan,Oki Setiawan,9900497323233144,Telepon,Baru
+ACT-0040,2026-09-10,Budi Santoso,Jakarta Sudirman,Taufik Nasution,9900552249906969,Follow Up,Follow Up
+ACT-0041,2026-09-10,BUDI SANTOSO,Jakarta Sudirman,Zahra Ramadhan,9900528505195269,Telepon,Follow Up
+ACT-0042,2026-09-11,Lina Kusuma,Surabaya,Arif Kurniawan,9900480674676784,Kunjungan,Baru
+ACT-0043,11/09/2026,Nur Aisyah,Makassar,Arif Sihombing,9900512422479334,Telepon,Baru
+ACT-0044,2026-09-11,Budi Santosa,Surabaya,Joko Wijaya,9900228154747574,Telepon,Pending
+ACT-0045,2026-09-11,Lina Kusuma,Surabaya,Mega Hidayat,9900461125371746,Follow Up,Follow Up
+ACT-0046,11/09/2026,Hendra Gunawan,Bandung,Sari Hidayat,9900118959580857,Telepon,Follow Up
+ACT-0047,2026-09-12,Irwan Saputra,Makassar,Ahmad Rangkuti,9900068985987420,Telepon,Baru
+ACT-0048,2026-09-12,Budi Santoso,Jakarta Sudirman,Cahyo Hidayat,9900012219799765,Kunjungan,Baru
+ACT-0257,13/10/2026,Lina Kusuma,Surabaya,Galih Purnamasari,9900319120221003,Kunjungan,Baru
+ACT-0049,12/09/2026,Irwan Saputra,Makassar,Eka Pane,9900815058914183,Kunjungan,Baru
+ACT-0050,2026-09-12,Fajar Nugroho,Surabaya,Hana Prasetyo,9900109543884649,Kunjungan,Follow Up
+ACT-0051,2026-09-12,Agus Pratama,Jakarta Sudirman,Kartika Anggraini,9900464856396886,Telepon,Baru
+ACT-0052,2026-09-12,Budi Santosa,Surabaya,Lukman Rangkuti,9900600376547225,Kunjungan,Baru
+ACT-0266,2026-10-14,Lina Kusuma,Surabaya,Lukman Maulana,9900743786057380,Kunjungan,Pending
+ACT-0053,2026-09-12,Andi Siregar,Medan,Mega Setiawan,9900785546787274,Telepon,Follow Up
+ACT-0054,2026-09-12,Lina Kusuma,Surabaya,Nanda Halim,9900588623914524,Telepon,Follow Up
+ACT-0055,2026-09-12, Rina Wulandari ,Jakarta Sudirman,Oki Ramadhan,9900029258936876,Telepon,Baru
+ACT-0056,2026-09-13,Irwan Saputra,Makassar,Bayu Kurniawan,9900017542577734,Presentasi,Follow Up
+ACT-0057,2026-09-13,Hendra Gunawan,Bandung,Bayu Purnamasari,9900809404204604,Telepon,Baru
+ACT-0058,2026-09-13,Siti Rahmawati,Bandung,Kartika Halim,9900368887382058,Presentasi,Follow Up
+ACT-0059,14/09/2026,Maria  Simanjuntak,Medan,Arif Maulana,9900744658492210,Telepon,Baru
+ACT-0060,14/09/2026,Lina Kusuma,Surabaya,Bella Pane,9900928956694020,Follow Up,Batal
+ACT-0061,2026-09-14,Agus Pratama,Jakarta Sudirman,Galih Tanjung,9900953508450906,Kunjungan,Follow Up
+ACT-0062,2026-09-14,Rina Wulandari,Jakarta Sudirman,Indra Setiawan,9900266054590511,Kunjungan,Follow Up
+ACT-0063,2026-09-14,Fajar Nugroho,Surabaya,Oki Anggraini,9900819115155131,Follow Up,Pending
+ACT-0064,2026-09-14,Agus Pratama,Jakarta Sudirman,Oki Kurniawan,9900831656671073,Kunjungan,Pending
+ACT-0065,2026-09-14,Rina Wulandari,Jakarta Sudirman,Putri Hidayat,9900502924994028,Presentasi,Follow Up
+ACT-0066,2026-09-14,Nur Aisyah,Makassar,Yoga Anggraini,9900362899438223,Telepon,Baru
+ACT-0067,15/09/2026,Hendra Gunawan,Bandung,Bayu Purnamasari,9900809404204604,Telepon,Follow Up
+ACT-0068,2026-09-15,Budi Santosa,Surabaya,Joko Ramadhan,9900606440017890,Presentasi,Terbit Polis
+ACT-0069,2026-09-15,Fajar Nugroho,Surabaya,Kartika Maulana,9900114300550278,Kunjungan,Baru
+ACT-0070,2026-09-15,Maria Simanjuntak,Medan,Lukman Ramadhan,9900914016284962,Kunjungan,Baru
+ACT-0071,2026-09-15,Andi Siregar,Medan,Mega Setiawan,9900785546787274,Kunjungan,Follow Up
+ACT-0072,2026-09-16,Maria Simanjuntak,Medan,Arif Maulana,9900744658492210,Presentasi,Follow Up
+ACT-0073,16/09/2026,Nur Aisyah,Makassar,Arif Sihombing,9900512422479334,Presentasi,Follow Up
+ACT-0074,2026-09-16,Irwan Saputra,Makassar,Bayu Kurniawan,9900017542577734,Follow Up,Follow Up
+ACT-0075,2026-09-16,Hendra Gunawan,Bandung,Citra Tanjung,9900420662666002,Telepon,Follow Up
+ACT-0076,2026-09-16,Maria Simanjuntak,Medan,Dimas Nasution,9900533893544154,Telepon,Baru
+ACT-0077,2026-09-16,Hendra Gunawan ,Bandung,Eka Sihombing,9900327840732842,Kunjungan,Baru
+ACT-0078,2026-09-16,Budi Santosa,Surabaya,Gilang Wijaya,9900444557050589,Presentasi,Follow Up
+ACT-0079,2026-09-16,Fajar Nugroho,Surabaya,Hana Prasetyo,9900109543884649,Presentasi,Follow Up
+ACT-0080,2026-09-16,Nur Aisyah,Makassar,Wahyu Anggraini,9900931265346437,Telepon,Baru
+ACT-0081,2026-09-16,Budi Santosa,Surabaya,Yoga Halim,9900652913158643,Kunjungan,Baru
+ACT-0082,2026-09-17,Lina Kusuma,Surabaya,Arif Kurniawan,9900480674676784,Telepon,Follow Up
+ACT-0083,2026-09-17,Agus Pratama,Jakarta Sudirman,Arif Ramadhan,9900590686344944,Kunjungan,Baru
+ACT-0084,2026-09-17,Andi Siregar,Medan,Fitri Pane,9900328576414662,Kunjungan,Baru
+ACT-0085,2026-09-17,Maria Simanjuntak,Medan,Gilang Kurniawan,9900521259933250,Telepon,Follow Up
+ACT-0086,2026-09-17,Agus Pratama,Jakarta Sudirman,Kartika Anggraini,9900464856396886,Kunjungan,Follow Up
+ACT-0087,2026-09-17,Irwan Saputra,Makassar,Nanda Wijaya,9900512359933803,Follow Up,Follow Up
+ACT-0088,2026-09-17,Rina Wulandari,Jakarta Sudirman,Oki Ramadhan,9900029258936876,Presentasi,Follow Up
+ACT-0089,2026-09-18,Hendra Gunawan,Bandung,Citra Tanjung,9900420662666002,Telepon,Pending
+ACT-0090,18/09/2026,Agus Pratama,Jakarta Sudirman,Galih Tanjung,9900953508450906,Follow Up,Batal
+ACT-0091,2026-09-18,Nur Aisyah,Makassar,Gilang Maulana,9900685210749744,Telepon,Baru
+ACT-0092,18/09/2026,Rina Wulandari,Jakarta Sudirman,Indra Setiawan,9900266054590511,Presentasi,Terbit Polis
+ACT-0093,2026-09-18,Lina Kusuma,Surabaya,Nanda Halim,9900588623914524,Follow Up,Follow Up
+ACT-0094,2026-09-18,Budi Santoso,Jakarta Sudirman,Sari Anggraini,9900186544791186,Kunjungan,Baru
+ACT-0095,2026-09-18,Hendra Gunawan,Bandung,Sari Hidayat,9900118959580857,Telepon,Batal
+ACT-0096,2026-09-18,Siti Rahmawati,Bandung,Vina Daulay,9900143222337957,Telepon,Baru
+ACT-0408,2026-11-02,BUDI SANTOSO,Jakarta Sudirman,Ahmad Sihombing,9900225512404507,Follow Up,Follow Up
+ACT-0097,2026-09-18, Rina Wulandari ,Jakarta Sudirman,Yoga Purnamasari,9900230900243227,Kunjungan,Baru
+ACT-0098,2026-09-19,Irwan Saputra,Makassar,Eka Pane,9900815058914183,Presentasi,Terbit Polis
+ACT-0099,2026-09-19,Yudi Permana,Bandung,Fitri Setiawan,9900026684228098,Kunjungan,Baru
+ACT-0100,2026-09-19,Fajar Nugroho,Surabaya,Hana Prasetyo,9900109543884649,Presentasi,Terbit Polis
+ACT-0101,2026-09-19,Budi Santosa,Surabaya,Indra Lubis,9900608065990590,Telepon,Baru
+ACT-0102,2026-09-19,Fajar Nugroho,Surabaya,Kartika Maulana,9900114300550278,Follow Up,Follow Up
+ACT-0103,2026-09-19,Andi Siregar,Medan,Oki Setiawan,9900497323233144,Kunjungan,Terbit Polis
+ACT-0104,2026-09-19,Nur Aisyah,Makassar,Yoga Anggraini,9900362899438223,Telepon,Follow Up
+ACT-0105,2026-09-20,Rina Wulandari,Jakarta Sudirman,Ahmad Wijaya,9900834787810224,Kunjungan,Baru
+ACT-0106,2026-09-20,Rina Wulandari,Jakarta Sudirman,Putri Hidayat,9900502924994028,Kunjungan,Follow Up
+ACT-0107,2026-09-20,Siti Rahmawati,Bandung,Yoga Susanto,9900402008410616,Telepon,Baru
+ACT-0108,2026-09-20,BUDI SANTOSO,Jakarta Sudirman,Zahra Ramadhan,9900528505195269,Follow Up,Terbit Polis
+ACT-0109,2026-09-21,Agus Pratama,Jakarta Sudirman,Arif Ramadhan,9900590686344944,Kunjungan,Batal
+ACT-0110,2026-09-21,Andi Siregar,Medan,Fitri Pane,9900328576414662,Presentasi,Follow Up
+ACT-0111,2026-09-21,Budi Santosa,Surabaya,Lukman Rangkuti,9900600376547225,Presentasi,Follow Up
+ACT-0112,2026-09-21,Lina Kusuma,Surabaya,Mega Hidayat,9900461125371746,Follow Up,Pending
+ACT-0113,21/09/2026,Andi Siregar,Medan,Vina Purnamasari,9900138039549798,Telepon,Baru
+ACT-0114,2026-09-21,Siti Rahmawati,Bandung,Yoga Hidayat,9900224326779223,Kunjungan,Baru
+ACT-0115,2026-09-21,Yudi Permana,Bandung,Zahra Syahputra,9900628579321516,Telepon,Baru
+ACT-0116,2026-09-22,Irwan Saputra,Makassar,Ahmad Rangkuti,9900068985987420,Telepon,Follow Up
+ACT-0117,2026-09-22,Budi Santoso,Jakarta Sudirman,Cahyo Hidayat,9900012219799765,Follow Up,Pending
+ACT-0118,2026-09-22,Lina Kusuma,Surabaya,Cahyo Kurniawan,9900198510235520,Telepon,Baru
+ACT-0119,2026-09-22,Rina Wulandari,Jakarta Sudirman,Galih Kurniawan,9900780956624196,Telepon,Baru
+ACT-0120,2026-09-22,Maria  Simanjuntak,Medan,Gilang Kurniawan,9900521259933250,Telepon,Pending
+ACT-0121,2026-09-22,Fajar Nugroho,Surabaya,Indra Kurniawan,9900321286486439,Telepon,Baru
+ACT-0122,2026-09-22,Agus Pratama,Jakarta Sudirman,Kartika Anggraini,9900464856396886,Presentasi,Follow Up
+ACT-0123,2026-09-22,Maria  Simanjuntak,Medan,Lukman Ramadhan,9900914016284962,Follow Up,Follow Up
+ACT-0124,2026-09-22,Budi Santoso,Jakarta Sudirman,Sari Anggraini,9900186544791186,Follow Up,Follow Up
+ACT-0125,22/09/2026,Nur Aisyah,Makassar,Yoga Anggraini,9900362899438223,Follow Up,Follow Up
+ACT-0126,2026-09-23,Lina Kusuma,Surabaya,Arif Kurniawan,9900480674676784,Telepon,Follow Up
+ACT-0127,23/09/2026,Yudi Permana,Bandung,Fitri Setiawan,9900026684228098,Presentasi,Pending
+ACT-0128,2026-09-23,Yudi Permana,Bandung,Zahra Syahputra,9900628579321516,Kunjungan,Follow Up
+ACT-0129,2026-09-24, Rina Wulandari ,Jakarta Sudirman,Ahmad Wijaya,9900834787810224,Kunjungan,Terbit Polis
+ACT-0130,2026-09-24,Lina Kusuma,Surabaya,Cahyo Kurniawan,9900198510235520,Kunjungan,Follow Up
+ACT-0131,2026-09-24,Budi Santosa,Surabaya,Indra Lubis,9900608065990590,Follow Up,Batal
+ACT-0132,2026-09-24,Budi Santoso,Jakarta Sudirman,Sari Anggraini,9900186544791186,Kunjungan,Pending
+ACT-0133,24/09/2026,Rina Wulandari,Jakarta Sudirman,Taufik Kurniawan,9900604610709467,Kunjungan,Baru
+ACT-0134,2026-09-24,Siti Rahmawati,Bandung,Vina Daulay,9900143222337957,Kunjungan,Follow Up
+ACT-0135,2026-09-24,Andi Siregar,Medan,Vina Purnamasari,9900138039549798,Presentasi,Follow Up
+ACT-0136,2026-09-24,Siti Rahmawati,Bandung,Vina Tanjung,9900731905219589,Kunjungan,Baru
+ACT-0137,2026-09-24,Nur Aisyah,Makassar,Wahyu Anggraini,9900931265346437,Follow Up,Pending
+ACT-0138,2026-09-24,Siti Rahmawati,Bandung,Yoga Susanto,9900402008410616,Follow Up,Follow Up
+ACT-0139,2026-09-25,Nur Aisyah,Makassar,Arif Sihombing,9900512422479334,Kunjungan,Follow Up
+ACT-0140,25/09/2026,Maria Simanjuntak,Medan,Dimas Nasution,9900533893544154,Telepon,Follow Up
+ACT-0141,2026-09-25,Andi Siregar,Medan,Fitri Pane,9900328576414662,Presentasi,Follow Up
+ACT-0142,2026-09-25,Nur Aisyah,Makassar,Gilang Maulana,9900685210749744,Telepon,Follow Up
+ACT-0143,2026-09-25,Fajar Nugroho,Surabaya,Kartika Maulana,9900114300550278,Kunjungan,Batal
+ACT-0144,2026-09-25,Rina Wulandari,Jakarta Sudirman,Oki Ramadhan,9900029258936876,Follow Up,Follow Up
+ACT-0145,2026-09-25,Rina Wulandari,Jakarta Sudirman,Putri Hidayat,9900502924994028,Follow Up,Terbit Polis
+ACT-0146,2026-09-25,Agus Pratama,Jakarta Sudirman,Zahra Daulay,9900791159265672,Telepon,Baru
+ACT-0147,2026-09-26,Budi Santoso,Jakarta Sudirman,Ahmad Syahputra,9900931049936398,Kunjungan,Baru
+ACT-0148,2026-09-26,Agus Pratama,Jakarta Sudirman,Bella Sihombing,9900793181485164,Telepon,Baru
+ACT-0149,2026-09-26,Budi Santosa,Surabaya,Bella Susanto,9900104790301417,Kunjungan,Baru
+ACT-0150,2026-09-26,Hendra Gunawan,Bandung,Eka Sihombing,9900327840732842,Telepon,Follow Up
+ACT-0151,26/09/2026,Andi Siregar,Medan,Galih Daulay,9900556430516018,Kunjungan,Baru
+ACT-0152,2026-09-26,Budi Santoso,Jakarta Sudirman,Indra Syahputra,9900151660859798,Telepon,Baru
+ACT-0153,2026-09-26,Budi Santosa,Surabaya,Yoga Halim,9900652913158643,Kunjungan,Terbit Polis
+ACT-0154,27/09/2026,Budi Santoso,Jakarta Sudirman,Mega Sihombing,9900956905124327,Telepon,Baru
+ACT-0155,2026-09-27,Lina Kusuma,Surabaya,Nanda Halim,9900588623914524,Presentasi,Pending
+ACT-0156,2026-09-27,Yudi Permana,Bandung,Utami Pane,9900998882523829,Kunjungan,Baru
+ACT-0157,2026-09-28,Budi Santoso,Jakarta Sudirman,Ahmad Syahputra,9900931049936398,Presentasi,Follow Up
+ACT-0158,2026-09-28,Fajar Nugroho,Surabaya,Dina Daulay,9900826866522761,Telepon,Baru
+ACT-0159,2026-09-28,Maria Simanjuntak,Medan,Eka Lubis,9900949138318561,Kunjungan,Baru
+ACT-0160,2026-09-28,Rina Wulandari,Jakarta Sudirman,Galih Kurniawan,9900780956624196,Follow Up,Pending
+ACT-0161,2026-09-28,Budi Santoso,Jakarta Sudirman,Taufik Rangkuti,9900104250149684,Telepon,Baru
+ACT-0162,28/09/2026,Rina Wulandari,Jakarta Sudirman,Yoga Purnamasari,9900230900243227,Presentasi,Follow Up
+ACT-0163,2026-09-28,Agus Pratama,Jakarta Sudirman,Zahra Daulay,9900791159265672,Kunjungan,Follow Up
+ACT-0164,2026-09-29,Agus Pratama,Jakarta Sudirman,Bella Sihombing,9900793181485164,Telepon,Follow Up
+ACT-0165,2026-09-29,Yudi Permana,Bandung,Citra Sihombing,9900206267395163,Kunjungan,Baru
+ACT-0166,2026-09-29,Andi Siregar,Medan,Dimas Hidayat,9900154205162868,Telepon,Baru
+ACT-0167,2026-09-29, Rina Wulandari ,Jakarta Sudirman,Taufik Kurniawan,9900604610709467,Telepon,Pending
+ACT-0168,2026-09-30,Nur Aisyah,Makassar,Arif Sihombing,9900512422479334,Follow Up,Batal
+ACT-0169,30/09/2026,Irwan Saputra,Makassar,Bayu Setiawan,9900316099692328,Kunjungan,Baru
+ACT-0170,2026-09-30,Yudi Permana,Bandung,Bayu Tanjung,9900572178844422,Telepon,Baru
+ACT-0171,2026-09-30,Fajar Nugroho,Surabaya,Dina Daulay,9900826866522761,Follow Up,Follow Up
+ACT-0172,2026-09-30,Fajar Nugroho,Surabaya,Indra Kurniawan,9900321286486439,Kunjungan,Follow Up
+ACT-0173,2026-09-30,Maria Simanjuntak,Medan,Lukman Ramadhan,9900914016284962,Kunjungan,Follow Up
+ACT-0174,2026-09-30,Budi Santosa,Surabaya,Lukman Rangkuti,9900600376547225,Presentasi,Pending
+ACT-0175,2026-09-30,Yudi Permana,Bandung,Utami Pane,9900998882523829,Presentasi,Follow Up
+ACT-0176,2026-09-30,Irwan Saputra,Makassar,Vina Sihombing,9900130332960025,Kunjungan,Baru
+ACT-0177,2026-10-01,Irwan Saputra,Makassar,Ahmad Rangkuti,9900068985987420,Kunjungan,Follow Up
+ACT-0178,2026-10-01,Agus Pratama,Jakarta Sudirman,Bayu Pane,9900753624552113,Telepon,Baru
+ACT-0179,2026-10-01,Agus Pratama,Jakarta Sudirman,Bella Sihombing,9900793181485164,Presentasi,Follow Up
+ACT-0180,2026-10-01,Yudi Permana,Bandung,Sari Lubis,9900617890878594,Kunjungan,Baru
+ACT-0237,2026-10-10,Hendra Gunawan,Bandung,Fitri Halim,9900776217673631,Follow Up,Terbit Polis
+ACT-0181,2026-10-01,Siti Rahmawati,Bandung,Yoga Hidayat,9900224326779223,Presentasi,Follow Up
+ACT-0182,2026-10-01,Agus Pratama,Jakarta Sudirman,Zahra Daulay,9900791159265672,Presentasi,Follow Up
+ACT-0183,2026-10-02,Siti Rahmawati,Bandung,Cahyo Ramadhan,9900898015828592,Telepon,Baru
+ACT-0184,2026-10-02,Siti Rahmawati,Bandung,Dina Setiawan,9900299713743738,Kunjungan,Baru
+ACT-0185,2026-10-02,Andi Siregar,Medan,Galih Daulay,9900556430516018,Telepon,Follow Up
+ACT-0186,2026-10-02,Nur Aisyah,Makassar,Reza Nasution,9900477400475948,Kunjungan,Baru
+ACT-0187,02/10/2026,Siti Rahmawati,Bandung,Vina Daulay,9900143222337957,Kunjungan,Pending
+ACT-0188,2026-10-02,Budi Santoso,Jakarta Sudirman,Wahyu Halim,9900650673928103,Telepon,Baru
+ACT-0189,2026-10-03,Yudi Permana,Bandung,Bayu Tanjung,9900572178844422,Follow Up,Follow Up
+ACT-0190,03/10/2026,Fajar Nugroho,Surabaya,Dina Daulay,9900826866522761,Kunjungan,Follow Up
+ACT-0191,03/10/2026,Nur Aisyah,Makassar,Gilang Maulana,9900685210749744,Kunjungan,Follow Up
+ACT-0192,03/10/2026,Lina Kusuma,Surabaya,Lukman Maulana,9900743786057380,Telepon,Baru
+ACT-0193,2026-10-03,Siti Rahmawati,Bandung,Reza Anggraini,9900327474103662,Telepon,Baru
+ACT-0194,2026-10-03,Nur Aisyah,Makassar,Sari Purnamasari,9900197535045196,Kunjungan,Baru
+ACT-0195,2026-10-03,Siti Rahmawati,Bandung,Vina Tanjung,9900731905219589,Presentasi,Follow Up
+ACT-0196,2026-10-03,Siti Rahmawati,Bandung,Yoga Susanto,9900402008410616,Follow Up,Terbit Polis
+ACT-0197,2026-10-04,BUDI SANTOSO,Jakarta Sudirman,Ahmad Syahputra,9900931049936398,Follow Up,Follow Up
+ACT-0198,2026-10-04,Irwan Saputra,Makassar,Bayu Setiawan,9900316099692328,Follow Up,Follow Up
+ACT-0199,2026-10-04,Hendra Gunawan,Bandung,Fitri Halim,9900776217673631,Telepon,Baru
+ACT-0200,2026-10-05,Agus Pratama,Jakarta Sudirman,Bella Sihombing,9900793181485164,Telepon,Terbit Polis
+ACT-0201,2026-10-05,Budi Santosa,Surabaya,Bella Susanto,9900104790301417,Follow Up,Batal
+ACT-0202,2026-10-05,Maria  Simanjuntak,Medan,Dimas Nasution,9900533893544154,Kunjungan,Follow Up
+ACT-0203,2026-10-05,Siti Rahmawati,Bandung,Dina Setiawan,9900299713743738,Kunjungan,Follow Up
+ACT-0204,2026-10-05,Maria  Simanjuntak,Medan,Eka Lubis,9900949138318561,Kunjungan,Follow Up
+ACT-0205,2026-10-05,Andi Siregar,Medan,Fitri Pane,9900328576414662,Follow Up,Batal
+ACT-0206,2026-10-05,BUDI SANTOSO,Jakarta Sudirman,Mega Sihombing,9900956905124327,Presentasi,Follow Up
+ACT-0207,2026-10-05,Rina Wulandari,Jakarta Sudirman,Oki Ramadhan,9900029258936876,Kunjungan,Terbit Polis
+ACT-0208,2026-10-05,Budi Santoso,Jakarta Sudirman,Reza Ramadhan,9900941001410258,Telepon,Baru
+ACT-0209,2026-10-05, Rina Wulandari ,Jakarta Sudirman,Utami Halim,9900428440408474,Telepon,Baru
+ACT-0210,2026-10-05,Yudi Permana,Bandung,Utami Pane,9900998882523829,Follow Up,Follow Up
+ACT-0211,2026-10-06,BUDI SANTOSO,Jakarta Sudirman,Indra Syahputra,9900151660859798,Presentasi,Follow Up
+ACT-0212,2026-10-06,Andi Siregar,Medan,Lukman Firmansyah,9900753524621073,Kunjungan,Baru
+ACT-0213,2026-10-06,Yudi Permana,Bandung,Sari Lubis,9900617890878594,Kunjungan,Follow Up
+ACT-0214,2026-10-06,Budi Santoso,Jakarta Sudirman,Taufik Pane,9900647518935053,Kunjungan,Baru
+ACT-0215,2026-10-07,Lina Kusuma,Surabaya,Lukman Maulana,9900743786057380,Presentasi,Follow Up
+ACT-0216,2026-10-07,Lina Kusuma,Surabaya,Nanda Rangkuti,9900108705610433,Telepon,Baru
+ACT-0217,2026-10-07,Budi Santoso,Jakarta Sudirman,Taufik Rangkuti,9900104250149684,Kunjungan,Pending
+ACT-0218,2026-10-07,Budi Santoso,Jakarta Sudirman,Wahyu Halim,9900650673928103,Telepon,Follow Up
+ACT-0219,08/10/2026,Yudi Permana,Bandung,Citra Sihombing,9900206267395163,Follow Up,Follow Up
+ACT-0220,2026-10-08,Siti Rahmawati,Bandung,Galih Susanto,9900326679663290,Kunjungan,Baru
+ACT-0221,2026-10-08,Nur Aisyah,Makassar,Gilang Maulana,9900685210749744,Telepon,Terbit Polis
+ACT-0222,2026-10-08,Hendra Gunawan ,Bandung,Indra Halim,9900948275430745,Kunjungan,Baru
+ACT-0223,08/10/2026,BUDI SANTOSO,Jakarta Sudirman,Indra Syahputra,9900151660859798,Presentasi,Follow Up
+ACT-0224,2026-10-08,BUDI SANTOSO,Jakarta Sudirman,Mega Sihombing,9900956905124327,Kunjungan,Batal
+ACT-0225,2026-10-08,Budi Santoso,Jakarta Sudirman,Nanda Tanjung,9900134046777401,Kunjungan,Baru
+ACT-0226,08/10/2026,Nur Aisyah,Makassar,Oki Nasution,9900520615697492,Kunjungan,Baru
+ACT-0227,2026-10-08,Siti Rahmawati,Bandung,Vina Tanjung,9900731905219589,Follow Up,Follow Up
+ACT-0228,2026-10-09,Andi Siregar,Medan,Dimas Hidayat,9900154205162868,Presentasi,Follow Up
+ACT-0229,2026-10-09,Maria Simanjuntak,Medan,Lukman Ramadhan,9900914016284962,Presentasi,Pending
+ACT-0230,2026-10-09,Rina Wulandari,Jakarta Sudirman,Oki Tanjung,9900151102555400,Kunjungan,Baru
+ACT-0231,2026-10-09,Yudi Permana,Bandung,Reza Maulana,9900959898990872,Telepon,Baru
+ACT-0232,2026-10-09,Nur Aisyah,Makassar,Reza Nasution,9900477400475948,Telepon,Follow Up
+ACT-0233,2026-10-09,Irwan Saputra,Makassar,Vina Sihombing,9900130332960025,Telepon,Follow Up
+ACT-0234,2026-10-10,Yudi Permana,Bandung,Bayu Tanjung,9900572178844422,Follow Up,Pending
+ACT-0235,2026-10-10,Siti Rahmawati,Bandung,Cahyo Ramadhan,9900898015828592,Telepon,Follow Up
+ACT-0236,2026-10-10,Budi Santosa,Surabaya,Citra Rangkuti,9900850855143885,Telepon,Baru
+ACT-0237,2026-10-10,Hendra Gunawan,Bandung,Fitri Halim,9900776217673631,Follow Up,Terbit Polis
+ACT-0238,2026-10-10,Maria Simanjuntak,Medan,Galih Firmansyah,9900735413906466,Telepon,Baru
+ACT-0239,2026-10-10,Irwan Saputra,Makassar,Hana Lubis,9900442682734568,Kunjungan,Baru
+ACT-0240,2026-10-10,Fajar Nugroho,Surabaya,Indra Kurniawan,9900321286486439,Follow Up,Follow Up
+ACT-0241,2026-10-10,Irwan Saputra,Makassar,Joko Halim,9900082579349222,Telepon,Baru
+ACT-0242,2026-10-10,Siti Rahmawati,Bandung,Reza Anggraini,9900327474103662,Presentasi,Batal
+ACT-0243,2026-10-10,Budi Santoso,Jakarta Sudirman,Reza Ramadhan,9900941001410258,Telepon,Pending
+ACT-0244,2026-10-10,Yudi Permana,Bandung,Utami Pane,9900998882523829,Follow Up,Pending
+ACT-0245,2026-10-11,Hendra Gunawan ,Bandung,Arif Wijaya,9900401923035575,Kunjungan,Baru
+ACT-0246,11/10/2026,Agus Pratama,Jakarta Sudirman,Bayu Pane,9900753624552113,Presentasi,Follow Up
+ACT-0247,11/10/2026,Siti Rahmawati,Bandung,Eko Rangkuti,9900205717560700,Telepon,Baru
+ACT-0248,2026-10-11,Siti Rahmawati,Bandung,Yoga Hidayat,9900224326779223,Follow Up,Pending
+ACT-0249,12/10/2026,Maria Simanjuntak,Medan,Eka Lubis,9900949138318561,Follow Up,Follow Up
+ACT-0250,2026-10-12,Andi Siregar,Medan,Galih Daulay,9900556430516018,Follow Up,Follow Up
+ACT-0251,2026-10-12,Nur Aisyah,Makassar,Oki Nasution,9900520615697492,Presentasi,Follow Up
+ACT-0252,2026-10-12,Nur Aisyah,Makassar,Sari Purnamasari,9900197535045196,Follow Up,Follow Up
+ACT-0253,13/10/2026,Budi Santoso,Jakarta Sudirman,Ahmad Syahputra,9900931049936398,Telepon,Batal
+ACT-0254,2026-10-13,Yudi Permana,Bandung,Citra Sihombing,9900206267395163,Follow Up,Follow Up
+ACT-0255,13/10/2026,Maria Simanjuntak,Medan,Dimas Nasution,9900533893544154,Telepon,Pending
+ACT-0256,2026-10-13,Budi Santosa,Surabaya,Fitri Kurniawan,9900222489309609,Telepon,Baru
+ACT-0257,13/10/2026,Lina Kusuma,Surabaya,Galih Purnamasari,9900319120221003,Kunjungan,Baru
+ACT-0258,2026-10-13,Fajar Nugroho,Surabaya,Gilang Firmansyah,9900309968535004,Telepon,Baru
+ACT-0259,2026-10-13,Andi Siregar,Medan,Lukman Firmansyah,9900753524621073,Presentasi,Follow Up
+ACT-0260,2026-10-13,Budi Santosa,Surabaya,Lukman Nasution,9900710951587604,Telepon,Baru
+ACT-0261,2026-10-13,Budi Santoso,Jakarta Sudirman,Taufik Pane,9900647518935053,Kunjungan,Batal
+ACT-0262,2026-10-13,Rina Wulandari,Jakarta Sudirman,Utami Halim,9900428440408474,Kunjungan,Follow Up
+ACT-0263,2026-10-14,Agus Pratama,Jakarta Sudirman,Bayu Pane,9900753624552113,Presentasi,Follow Up
+ACT-0264,2026-10-14,Siti Rahmawati,Bandung,Dina Setiawan,9900299713743738,Follow Up,Follow Up
+ACT-0265,14/10/2026,Budi Santosa,Surabaya,Lukman Daulay,9900455056771303,Telepon,Baru
+ACT-0266,2026-10-14,Lina Kusuma,Surabaya,Lukman Maulana,9900743786057380,Kunjungan,Pending
+ACT-0267,2026-10-14,Nur Aisyah,Makassar,Sari Purnamasari,9900197535045196,Presentasi,Terbit Polis
+ACT-0268,2026-10-14,Irwan Saputra,Makassar,Vina Sihombing,9900130332960025,Telepon,Follow Up
+ACT-0269,2026-10-15,Budi Santoso,Jakarta Sudirman,Arif Lubis,9900337497203528,Kunjungan,Baru
+ACT-0270,2026-10-15,Andi Siregar,Medan,Dimas Hidayat,9900154205162868,Kunjungan,Follow Up
+ACT-0271,15/10/2026,Fajar Nugroho,Surabaya,Indra Kurniawan,9900321286486439,Follow Up,Terbit Polis
+ACT-0272,2026-10-15,Siti Rahmawati,Bandung,Joko Hidayat,9900447868389035,Kunjungan,Baru
+ACT-0273,2026-10-15,Nur Aisyah,Makassar,Reza Syahputra,9900794292841402,Kunjungan,Baru
+ACT-0274,2026-10-15,Rina Wulandari,Jakarta Sudirman,Utami Halim,9900428440408474,Presentasi,Follow Up
+ACT-0275,2026-10-15,Budi Santoso,Jakarta Sudirman,Vina Maulana,9900606260225621,Kunjungan,Baru
+ACT-0399,2026-10-31,Irwan Saputra,Makassar,Hana Setiawan,9900705650104508,Kunjungan,Baru
+ACT-0276,2026-10-16,Siti Rahmawati,Bandung,Dina Setiawan,9900299713743738,Follow Up,Pending
+ACT-0277,2026-10-16,Fajar Nugroho,Surabaya,Gilang Firmansyah,9900309968535004,Follow Up,Follow Up
+ACT-0278,16/10/2026,Irwan Saputra,Makassar,Gilang Tanjung,9900972208170346,Telepon,Baru
+ACT-0279,2026-10-16,Irwan Saputra,Makassar,Hana Lubis,9900442682734568,Follow Up,Follow Up
+ACT-0280,2026-10-16,Irwan Saputra,Makassar,Joko Halim,9900082579349222,Follow Up,Follow Up
+ACT-0281,2026-10-16,Budi Santosa,Surabaya,Lukman Daulay,9900455056771303,Follow Up,Follow Up
+ACT-0282,16/10/2026,Lina Kusuma,Surabaya,Nanda Rangkuti,9900108705610433,Presentasi,Batal
+ACT-0283,2026-10-16,Agus Pratama,Jakarta Sudirman,Putri Setiawan,9900042346931672,Telepon,Baru
+ACT-0284,2026-10-16,Siti Rahmawati,Bandung,Taufik Hidayat,9900489032731430,Kunjungan,Baru
+ACT-0285,2026-10-17,Budi Santoso,Jakarta Sudirman,Arif Lubis,9900337497203528,Kunjungan,Terbit Polis
+ACT-0286,2026-10-17,Siti Rahmawati,Bandung,Galih Susanto,9900326679663290,Presentasi,Follow Up
+ACT-0287,2026-10-17,Agus Pratama,Jakarta Sudirman,Mega Prasetyo,9900499803977292,Kunjungan,Baru
+ACT-0288,2026-10-17,Nur Aisyah,Makassar,Reza Syahputra,9900794292841402,Presentasi,Follow Up
+ACT-0289,2026-10-17,Maria Simanjuntak,Medan,Vina Kurniawan,9900331889935753,Kunjungan,Baru
+ACT-0290,2026-10-17,Nur Aisyah,Makassar,Zahra Susanto,9900608545287104,Telepon,Baru
+ACT-0291,2026-10-18,Hendra Gunawan ,Bandung,Dimas Firmansyah,9900017437292372,Kunjungan,Baru
+ACT-0292,2026-10-18,Andi Siregar,Medan,Dimas Hidayat,9900154205162868,Telepon,Batal
+ACT-0293,18/10/2026,Rina Wulandari,Jakarta Sudirman,Dimas Prasetyo,9900768699161088,Kunjungan,Baru
+ACT-0294,2026-10-18,Budi Santosa,Surabaya,Fitri Kurniawan,9900222489309609,Follow Up,Follow Up
+ACT-0295,2026-10-18,Hendra Gunawan ,Bandung,Indra Halim,9900948275430745,Telepon,Follow Up
+ACT-0296,2026-10-18,Budi Santosa,Surabaya,Lukman Daulay,9900455056771303,Follow Up,Follow Up
+ACT-0297,18/10/2026,Budi Santosa,Surabaya,Lukman Nasution,9900710951587604,Kunjungan,Follow Up
+ACT-0298,2026-10-18,Nur Aisyah,Makassar,Lukman Tanjung,9900863627964463,Telepon,Baru
+ACT-0299,2026-10-18,Budi Santoso,Jakarta Sudirman,Nanda Tanjung,9900134046777401,Telepon,Follow Up
+ACT-0300,2026-10-18,Nur Aisyah,Makassar,Reza Nasution,9900477400475948,Kunjungan,Terbit Polis
+ACT-0301,2026-10-18,Siti Rahmawati,Bandung,Vina Tanjung,9900731905219589,Presentasi,Batal
+ACT-0302,2026-10-19,Rina Wulandari,Jakarta Sudirman,Ahmad Lubis,9900775449226737,Telepon,Baru
+ACT-0303,2026-10-19,Budi Santosa,Surabaya,Citra Rangkuti,9900850855143885,Presentasi,Follow Up
+ACT-0304,19/10/2026,Rina Wulandari,Jakarta Sudirman,Dimas Wijaya,9900649892107524,Kunjungan,Baru
+ACT-0305,2026-10-19, Rina Wulandari ,Jakarta Sudirman,Dina Rangkuti,9900676971955711,Kunjungan,Baru
+ACT-0306,2026-10-19,Maria Simanjuntak,Medan,Oki Sihombing,9900252044282566,Kunjungan,Baru
+ACT-0307,2026-10-19,Rina Wulandari,Jakarta Sudirman,Oki Tanjung,9900151102555400,Kunjungan,Follow Up
+ACT-0308,2026-10-19,Agus Pratama,Jakarta Sudirman,Putri Setiawan,9900042346931672,Follow Up,Follow Up
+ACT-0309,2026-10-19,Yudi Permana,Bandung,Reza Maulana,9900959898990872,Telepon,Follow Up
+ACT-0310,2026-10-19,Lina Kusuma,Surabaya,Sari Maulana,9900348781225552,Telepon,Baru
+ACT-0311,2026-10-19,Nur Aisyah,Makassar,Utami Firmansyah,9900096556432882,Kunjungan,Baru
+ACT-0312,2026-10-20,Hendra Gunawan,Bandung,Arif Wijaya,9900401923035575,Telepon,Pending
+ACT-0313,2026-10-20,Yudi Permana,Bandung,Citra Sihombing,9900206267395163,Kunjungan,Pending
+ACT-0314,2026-10-20,Siti Rahmawati,Bandung,Eko Rangkuti,9900205717560700,Presentasi,Follow Up
+ACT-0315,20/10/2026,Maria Simanjuntak,Medan,Galih Firmansyah,9900735413906466,Follow Up,Follow Up
+ACT-0316,2026-10-20,Irwan Saputra,Makassar,Gilang Tanjung,9900972208170346,Telepon,Follow Up
+ACT-0317,2026-10-20,Nur Aisyah,Makassar,Lukman Tanjung,9900863627964463,Telepon,Batal
+ACT-0318,2026-10-20,Nur Aisyah,Makassar,Oki Nasution,9900520615697492,Kunjungan,Follow Up
+ACT-0319,2026-10-20,Nur Aisyah,Makassar,Zahra Susanto,9900608545287104,Kunjungan,Follow Up
+ACT-0320,2026-10-21,Lina Kusuma,Surabaya,Arif Nasution,9900961596318142,Kunjungan,Baru
+ACT-0321,2026-10-21,Maria Simanjuntak,Medan,Cahyo Purnamasari,9900320608809865,Kunjungan,Baru
+ACT-0322,2026-10-21,Lina Kusuma,Surabaya,Cahyo Rangkuti,9900929803672566,Kunjungan,Baru
+ACT-0323,2026-10-21,Fajar Nugroho,Surabaya,Cahyo Susanto,9900613552468155,Telepon,Baru
+ACT-0324,2026-10-21,Siti Rahmawati,Bandung,Galih Susanto,9900326679663290,Follow Up,Follow Up
+ACT-0325,2026-10-21,Siti Rahmawati,Bandung,Joko Hidayat,9900447868389035,Follow Up,Follow Up
+ACT-0326,2026-10-21,Budi Santosa,Surabaya,Lukman Daulay,9900455056771303,Kunjungan,Pending
+ACT-0327,21/10/2026,Rina Wulandari,Jakarta Sudirman,Oki Tanjung,9900151102555400,Follow Up,Pending
+ACT-0328,2026-10-21,Budi Santoso,Jakarta Sudirman,Utami Rangkuti,9900053704247645,Kunjungan,Baru
+ACT-0329,2026-10-22,Lina Kusuma,Surabaya,Cahyo Syahputra,9900604126062343,Telepon,Baru
+ACT-0330,2026-10-22,Budi Santosa,Surabaya,Citra Rangkuti,9900850855143885,Follow Up,Batal
+ACT-0331,2026-10-22,Hendra Gunawan,Bandung,Hana Wijaya,9900808195197792,Kunjungan,Baru
+ACT-0332,2026-10-22,Agus Pratama,Jakarta Sudirman,Mega Prasetyo,9900499803977292,Presentasi,Follow Up
+ACT-0333,2026-10-22,Nur Aisyah,Makassar,Reza Syahputra,9900794292841402,Kunjungan,Batal
+ACT-0334,2026-10-22,Siti Rahmawati,Bandung,Taufik Hidayat,9900489032731430,Presentasi,Follow Up
+ACT-0335,2026-10-22,Yudi Permana,Bandung,Utami Kurniawan,9900356628968466,Telepon,Baru
+ACT-0336,2026-10-23,Maria  Simanjuntak,Medan,Cahyo Purnamasari,9900320608809865,Kunjungan,Follow Up
+ACT-0337,2026-10-23,Hendra Gunawan,Bandung,Dimas Firmansyah,9900017437292372,Presentasi,Follow Up
+ACT-0338,2026-10-23,Maria  Simanjuntak,Medan,Eka Syahputra,9900184743021583,Kunjungan,Baru
+ACT-0339,23/10/2026,Lina Kusuma,Surabaya,Galih Purnamasari,9900319120221003,Follow Up,Batal
+ACT-0340,2026-10-23,Fajar Nugroho,Surabaya,Gilang Firmansyah,9900309968535004,Follow Up,Pending
+ACT-0341,2026-10-23,Irwan Saputra,Makassar,Hana Lubis,9900442682734568,Follow Up,Follow Up
+ACT-0342,2026-10-23,Andi Siregar,Medan,Lukman Firmansyah,9900753524621073,Kunjungan,Terbit Polis
+ACT-0343,2026-10-23,Maria  Simanjuntak,Medan,Vina Kurniawan,9900331889935753,Presentasi,Follow Up
+ACT-0344,23/10/2026,Budi Santoso,Jakarta Sudirman,Vina Maulana,9900606260225621,Kunjungan,Follow Up
+ACT-0345,2026-10-24,Rina Wulandari,Jakarta Sudirman,Dimas Prasetyo,9900768699161088,Presentasi,Pending
+ACT-0346,2026-10-24,Nur Aisyah,Makassar,Eko Daulay,9900628452133652,Telepon,Baru
+ACT-0347,2026-10-24,Andi Siregar,Medan,Mega Syahputra,9900518595430147,Kunjungan,Baru
+ACT-0348,2026-10-24,Maria Simanjuntak,Medan,Reza Pane,9900286167868639,Kunjungan,Baru
+ACT-0349,2026-10-24,BUDI SANTOSO,Jakarta Sudirman,Utami Rangkuti,9900053704247645,Presentasi,Follow Up
+ACT-0350,2026-10-24,Rina Wulandari,Jakarta Sudirman,Yoga Lubis,9900489819225213,Telepon,Baru
+ACT-0351,2026-10-25,Lina Kusuma,Surabaya,Cahyo Syahputra,9900604126062343,Follow Up,Follow Up
+ACT-0352,2026-10-25,Hendra Gunawan,Bandung,Dimas Firmansyah,9900017437292372,Telepon,Follow Up
+ACT-0353,2026-10-25,Hendra Gunawan ,Bandung,Eka Hidayat,9900404482627645,Kunjungan,Baru
+ACT-0354,2026-10-25,Maria Simanjuntak,Medan,Galih Firmansyah,9900735413906466,Telepon,Follow Up
+ACT-0355,2026-10-25,Maria Simanjuntak,Medan,Oki Sihombing,9900252044282566,Presentasi,Follow Up
+ACT-0356,2026-10-25,Rina Wulandari,Jakarta Sudirman,Utami Halim,9900428440408474,Presentasi,Pending
+ACT-0357,26/10/2026,Lina Kusuma,Surabaya,Arif Nasution,9900961596318142,Follow Up,Follow Up
+ACT-0358,2026-10-26,Maria  Simanjuntak,Medan,Eka Syahputra,9900184743021583,Telepon,Follow Up
+ACT-0359,26/10/2026,Siti Rahmawati,Bandung,Joko Hidayat,9900447868389035,Telepon,Follow Up
+ACT-0360,2026-10-26,Budi Santosa,Surabaya,Lukman Nasution,9900710951587604,Kunjungan,Follow Up
+ACT-0361,26/10/2026,Lina Kusuma,Surabaya,Sari Maulana,9900348781225552,Telepon,Follow Up
+ACT-0362,2026-10-26,Rina Wulandari,Jakarta Sudirman,Sari Susanto,9900808794087512,Kunjungan,Baru
+ACT-0363,2026-10-26,Nur Aisyah,Makassar,Utami Firmansyah,9900096556432882,Kunjungan,Terbit Polis
+ACT-0364,2026-10-26,Nur Aisyah,Makassar,Zahra Susanto,9900608545287104,Telepon,Terbit Polis
+ACT-0365,27/10/2026,Rina Wulandari,Jakarta Sudirman,Dimas Wijaya,9900649892107524,Kunjungan,Follow Up
+ACT-0366,2026-10-27,Fajar Nugroho,Surabaya,Eko Lubis,9900218880582764,Telepon,Baru
+ACT-0367,2026-10-27,Siti Rahmawati,Bandung,Eko Rangkuti,9900205717560700,Kunjungan,Follow Up
+ACT-0368,27/10/2026,Agus Pratama,Jakarta Sudirman,Putri Setiawan,9900042346931672,Presentasi,Batal
+ACT-0369,2026-10-27,Yudi Permana,Bandung,Utami Kurniawan,9900356628968466,Kunjungan,Pending
+ACT-0370,2026-10-27, Rina Wulandari ,Jakarta Sudirman,Yoga Lubis,9900489819225213,Follow Up,Pending
+ACT-0371,28/10/2026,Andi Siregar,Medan,Ahmad Maulana,9900979627445618,Kunjungan,Baru
+ACT-0372,2026-10-28,Budi Santoso,Jakarta Sudirman,Ahmad Sihombing,9900225512404507,Kunjungan,Baru
+ACT-0373,2026-10-28,Fajar Nugroho,Surabaya,Cahyo Susanto,9900613552468155,Presentasi,Batal
+ACT-0374,2026-10-28,Rina Wulandari,Jakarta Sudirman,Dina Rangkuti,9900676971955711,Telepon,Follow Up
+ACT-0375,2026-10-28,Lina Kusuma,Surabaya,Eka Tanjung,9900516781372502,Kunjungan,Baru
+ACT-0376,2026-10-28,Nur Aisyah,Makassar,Eko Sihombing,9900423773954188,Kunjungan,Baru
+ACT-0377,2026-10-28,Budi Santosa,Surabaya,Fitri Kurniawan,9900222489309609,Kunjungan,Follow Up
+ACT-0378,2026-10-28,Siti Rahmawati,Bandung,Joko Hidayat,9900447868389035,Presentasi,Batal
+ACT-0379,2026-10-28,Andi Siregar,Medan,Mega Syahputra,9900518595430147,Kunjungan,Follow Up
+ACT-0084,2026-09-17,Andi Siregar,Medan,Fitri Pane,9900328576414662,Kunjungan,Baru
+ACT-0380,2026-10-28,Budi Santoso,Jakarta Sudirman,Nanda Tanjung,9900134046777401,Telepon,Follow Up
+ACT-0381,2026-10-28,Lina Kusuma,Surabaya,Sari Firmansyah,9900188220477271,Telepon,Baru
+ACT-0382,2026-10-29,Rina Wulandari,Jakarta Sudirman,Ahmad Lubis,9900775449226737,Telepon,Follow Up
+ACT-0383,2026-10-29,Hendra Gunawan,Bandung,Dina Purnamasari,9900921552168899,Telepon,Baru
+ACT-0384,2026-10-29,Hendra Gunawan,Bandung,Eka Hidayat,9900404482627645,Follow Up,Follow Up
+ACT-0385,2026-10-29,Fajar Nugroho,Surabaya,Eko Lubis,9900218880582764,Kunjungan,Follow Up
+ACT-0386,29/10/2026,Siti Rahmawati,Bandung,Eko Rangkuti,9900205717560700,Kunjungan,Batal
+ACT-0387,2026-10-29,Budi Santosa,Surabaya,Hana Tanjung,9900169545198242,Telepon,Baru
+ACT-0388,2026-10-29,Andi Siregar,Medan,Nanda Purnamasari,9900502420446685,Telepon,Baru
+ACT-0389,2026-10-29,Agus Pratama,Jakarta Sudirman,Oki Wijaya,9900916952455187,Kunjungan,Baru
+ACT-0390,2026-10-29,Siti Rahmawati,Bandung,Vina Pane,9900976233381928,Telepon,Baru
+ACT-0391,2026-10-30,Lina Kusuma,Surabaya,Cahyo Rangkuti,9900929803672566,Kunjungan,Follow Up
+ACT-0392,30/10/2026,Andi Siregar,Medan,Galih Anggraini,9900135620772051,Telepon,Baru
+ACT-0393,2026-10-30,Irwan Saputra,Makassar,Gilang Tanjung,9900972208170346,Telepon,Batal
+ACT-0394,2026-10-30,Hendra Gunawan ,Bandung,Hana Wijaya,9900808195197792,Kunjungan,Follow Up
+ACT-0395,2026-10-30,Siti Rahmawati,Bandung,Mega Kurniawan,9900001488308226,Kunjungan,Baru
+ACT-0396,30/10/2026,Maria  Simanjuntak,Medan,Reza Pane,9900286167868639,Telepon,Follow Up
+ACT-0397,2026-10-31,Lina Kusuma,Surabaya,Cahyo Syahputra,9900604126062343,Kunjungan,Batal
+ACT-0398,2026-10-31,Rina Wulandari,Jakarta Sudirman,Dina Rangkuti,9900676971955711,Telepon,Follow Up
+ACT-0399,2026-10-31,Irwan Saputra,Makassar,Hana Setiawan,9900705650104508,Kunjungan,Baru
+ACT-0400,2026-10-31,Hendra Gunawan,Bandung,Indra Sihombing,9900682225875321,Telepon,Baru
+ACT-0401,31/10/2026,BUDI SANTOSO,Jakarta Sudirman,Kartika Prasetyo,9900498983043364,Kunjungan,Baru
+ACT-0402,2026-10-31,Andi Siregar,Medan,Mega Syahputra,9900518595430147,Presentasi,Pending
+ACT-0403,2026-10-31,Lina Kusuma,Surabaya,Oki Pane,9900707905760477,Telepon,Baru
+ACT-0404,2026-11-01,Maria Simanjuntak,Medan,Eka Syahputra,9900184743021583,Telepon,Follow Up
+ACT-0405,2026-11-01,Maria Simanjuntak,Medan,Galih Firmansyah,9900735413906466,Telepon,Pending
+ACT-0406,2026-11-01,Siti Rahmawati,Bandung,Mega Kurniawan,9900001488308226,Kunjungan,Follow Up
+ACT-0407,2026-11-01,Siti Rahmawati,Bandung,Taufik Hidayat,9900489032731430,Follow Up,Follow Up
+ACT-0408,2026-11-02,BUDI SANTOSO,Jakarta Sudirman,Ahmad Sihombing,9900225512404507,Follow Up,Follow Up
+ACT-0409,2026-11-02,Nur Aisyah,Makassar,Eko Daulay,9900628452133652,Presentasi,Terbit Polis
+ACT-0410,2026-11-02,Irwan Saputra,Makassar,Hana Setiawan,9900705650104508,Follow Up,Follow Up
+ACT-0411,2026-11-02,Budi Santosa,Surabaya,Hana Tanjung,9900169545198242,Follow Up,Follow Up
+ACT-0412,2026-11-02,Budi Santoso,Jakarta Sudirman,Kartika Prasetyo,9900498983043364,Telepon,Follow Up
+ACT-0413,2026-11-02,Budi Santoso,Jakarta Sudirman,Vina Maulana,9900606260225621,Follow Up,Terbit Polis
+ACT-0414,2026-11-02,Siti Rahmawati,Bandung,Vina Pane,9900976233381928,Presentasi,Follow Up
+ACT-0415,2026-11-03, Rina Wulandari ,Jakarta Sudirman,Ahmad Lubis,9900775449226737,Telepon,Follow Up
+ACT-0416,2026-11-03,Rina Wulandari,Jakarta Sudirman,Dimas Wijaya,9900649892107524,Telepon,Follow Up
+ACT-0417,2026-11-03,Hendra Gunawan,Bandung,Eka Hidayat,9900404482627645,Telepon,Batal
+ACT-0418,2026-11-03,Nur Aisyah,Makassar,Eko Sihombing,9900423773954188,Presentasi,Follow Up
+ACT-0419,2026-11-03,Budi Santosa,Surabaya,Fitri Kurniawan,9900222489309609,Follow Up,Terbit Polis
+ACT-0420,2026-11-03, Rina Wulandari ,Jakarta Sudirman,Sari Susanto,9900808794087512,Presentasi,Follow Up
+ACT-0421,2026-11-04,Andi Siregar,Medan,Ahmad Maulana,9900979627445618,Presentasi,Follow Up
+ACT-0422,04/11/2026,Andi Siregar,Medan,Nanda Purnamasari,9900502420446685,Presentasi,Follow Up
+ACT-0423,2026-11-04,Maria Simanjuntak,Medan,Oki Sihombing,9900252044282566,Telepon,Follow Up
+ACT-0424,2026-11-05,Fajar Nugroho,Surabaya,Eko Lubis,9900218880582764,Telepon,Batal
+ACT-0425,05/11/2026,Irwan Saputra,Makassar,Hana Setiawan,9900705650104508,Follow Up,Follow Up
+ACT-0426,2026-11-05,Lina Kusuma,Surabaya,Oki Pane,9900707905760477,Telepon,Follow Up
+ACT-0427,2026-11-05,Lina Kusuma,Surabaya,Sari Firmansyah,9900188220477271,Follow Up,Follow Up
+ACT-0428,2026-11-06,Andi Siregar,Medan,Ahmad Maulana,9900979627445618,Telepon,Follow Up
+ACT-0429,06/11/2026, Rina Wulandari ,Jakarta Sudirman,Dina Rangkuti,9900676971955711,Kunjungan,Batal
+ACT-0430,06/11/2026,Andi Siregar,Medan,Galih Anggraini,9900135620772051,Presentasi,Batal
+ACT-0431,06/11/2026,Siti Rahmawati,Bandung,Mega Kurniawan,9900001488308226,Follow Up,Follow Up
+ACT-0432,2026-11-07,Budi Santoso,Jakarta Sudirman,Ahmad Sihombing,9900225512404507,Follow Up,Batal
+ACT-0433,2026-11-07,Lina Kusuma,Surabaya,Cahyo Rangkuti,9900929803672566,Follow Up,Terbit Polis
+ACT-0434,2026-11-07,Rina Wulandari,Jakarta Sudirman,Dimas Wijaya,9900649892107524,Presentasi,Batal
+ACT-0435,2026-11-07,Lina Kusuma,Surabaya,Eka Tanjung,9900516781372502,Follow Up,Follow Up
+ACT-0436,07/11/2026,Hendra Gunawan,Bandung,Indra Sihombing,9900682225875321,Telepon,Follow Up
+ACT-0437,2026-11-07,Agus Pratama,Jakarta Sudirman,Oki Wijaya,9900916952455187,Follow Up,Follow Up
+ACT-0438,2026-11-08,Hendra Gunawan,Bandung,Dina Purnamasari,9900921552168899,Kunjungan,Follow Up
+ACT-0439,2026-11-08,Budi Santosa,Surabaya,Hana Tanjung,9900169545198242,Kunjungan,Follow Up
+ACT-0440,2026-11-08,Andi Siregar,Medan,Nanda Purnamasari,9900502420446685,Presentasi,Batal
+ACT-0441,2026-11-09,BUDI SANTOSO,Jakarta Sudirman,Kartika Prasetyo,9900498983043364,Follow Up,Follow Up
+ACT-0442,2026-11-09,Maria Simanjuntak,Medan,Reza Pane,9900286167868639,Presentasi,Terbit Polis
+ACT-0443,10/11/2026,Rina Wulandari,Jakarta Sudirman,Ahmad Lubis,9900775449226737,Kunjungan,Terbit Polis
+ACT-0444,10/11/2026,Andi Siregar,Medan,Ahmad Maulana,9900979627445618,Follow Up,Pending
+ACT-0445,11/11/2026,Budi Santoso,Jakarta Sudirman,Kartika Prasetyo,9900498983043364,Kunjungan,Pending
+ACT-0446,11/11/2026,Siti Rahmawati,Bandung,Mega Kurniawan,9900001488308226,Telepon,Terbit Polis
+ACT-0447,2026-11-12,Nur Aisyah,Makassar,Eko Sihombing,9900423773954188,Presentasi,Follow Up
+ACT-0448,2026-11-12,Hendra Gunawan,Bandung,Indra Sihombing,9900682225875321,Kunjungan,Follow Up
+ACT-0449,2026-11-12, Rina Wulandari ,Jakarta Sudirman,Sari Susanto,9900808794087512,Follow Up,Terbit Polis
+ACT-0450,2026-11-13,Agus Pratama,Jakarta Sudirman,Oki Wijaya,9900916952455187,Presentasi,Terbit Polis
+ACT-0451,2026-11-15,Irwan Saputra,Makassar,Hana Setiawan,9900705650104508,Telepon,Batal
+ACT-0452,2026-11-15,Lina Kusuma,Surabaya,Sari Firmansyah,9900188220477271,Presentasi,Follow Up
+ACT-0453,16/11/2026,Budi Santosa,Surabaya,Hana Tanjung,9900169545198242,Follow Up,Terbit Polis
