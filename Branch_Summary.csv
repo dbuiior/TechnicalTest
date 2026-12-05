@@ -1,6 +1,0 @@
-﻿cabang,jumlah_marketing_aktif,name_marketing_aktif,jumlah_aktivitas,jenis_aktivitas,jumlah_jenis_aktivitas,jumlah_prospek,jumlah_polis,total_premi,rasio_konversi
-Bandung,139,['hendra gunawan' 'siti rahmawati' 'yudi permana'],139,['Kunjungan' 'Telepon' 'Follow Up' 'Presentasi'],4,139,118,1304000000.0,0.8489208633093526
-Jakarta Sudirman,430,"['agus pratama' 'budi santoso' 'budi santoso, s.e.' 'rina wulandari']",425,['Kunjungan' 'Telepon' 'Presentasi' 'Follow Up' nan],4,425,382,4276200000.0,0.8988235294117647
-Makassar,256,['dewi lestari' 'irwan saputra' 'nur aisyah'],250,[nan 'Kunjungan' 'Telepon' 'Presentasi' 'Follow Up'],4,250,256,3499350000.0,1.024
-Medan,105,['andi siregar' 'maria  simanjuntak' 'maria simanjuntak'],105,['Kunjungan' 'Presentasi' 'Telepon' 'Follow Up'],4,105,94,1152100000.0,0.8952380952380953
-Surabaya,270,['budi santosa' 'fajar nugroho' 'lina kusuma'],270,['Kunjungan' 'Telepon' 'Follow Up' 'Presentasi'],4,270,270,3433000000.0,1.0
