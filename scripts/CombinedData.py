@@ -1,8 +1,8 @@
 
 import pandas as pd
 
-df_production_polis = pd.read_csv('../produksi_polis.csv')
-df_effort_marketing = pd.read_csv('../effort_marketing.csv')
+df_production_polis = pd.read_csv('../../produksi_polis.csv')
+df_effort_marketing = pd.read_csv('../../effort_marketing.csv')
 
 df_production_polis["nama_marketing"] = (
     df_production_polis["nama_marketing"]
@@ -34,7 +34,7 @@ joinedData = joinedData.drop(
 )
 
 joinedData.to_csv(
-    'Joined_Data_By_Marketing.csv',
+    '../data/Joined_Data_By_Marketing.csv',
     index=False,
     encoding='utf-8-sig'
 )
