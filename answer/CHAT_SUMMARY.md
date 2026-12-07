@@ -72,8 +72,67 @@ Ringkasan kronologis diskusi pengerjaan tugas dari [BRIEF.md](../BRIEF.md) mengg
 
 ---
 
-## 7. Status File Workspace Terakhir
+## 7. Audit Duplikasi pada Skrip Awal (`1.200` Baris)
 
-- [scripts/CombinedData.py](./scripts/CombinedData.py): Menormalisasi spasi tepi & huruf kecil `nama_marketing`, melakukan `full outer join` mentah, dan menyatukan kolom `cabang` menjadi [Joined_Data_By_Marketing.csv](./Joined_Data_By_Marketing.csv).
-- [scripts/SummaryData.py](./scripts/SummaryData.py): Membaca `Joined_Data_By_Marketing.csv`, melakukan `groupby("cabang")`, menghitung `rasio_konversi = jumlah_polis / jumlah_prospek`, dan menyimpan ke [Branch_Summary.csv](./Branch_Summary.csv) (masih menggunakan `"count"` pada kolom jumlah dan `"sum"` pada data hasil join mentah).
-- [README.md](./README.md): Berisi asumsi `full outer join` dan langkah menjalankan `CombinedData.py` serta `SummaryData.py`.
+- **Pertanyaan:** Apakah kedua skrip Python yang dibuat dapat menimbulkan duplikasi data, dan bagaimana dampaknya terhadap hasil?
+- **Kesimpulan:**
+  - **Antar-eksekusi (idempotensi):** Aman. `to_csv(...)` menimpa file (*overwrite*), sehingga menjalankan ulang skrip berkali-kali tidak menambah baris baru.
+  - **Di dalam satu kali eksekusi:** Terjadi duplikasi dari 3 titik:
+    1. `effort_marketing.csv` memiliki 460 baris namun `id_aktivitas` uniknya 453 (7 baris duplikat), serta variasi `nama_marketing` (`'budi santoso'` vs `'budi santoso, s.e.'`, `'maria  simanjuntak'` vs `'maria simanjuntak'`).
+    2. `pd.merge` baris mentah di `CombinedData.py` menghasilkan `1.200` baris akibat perkalian silang *many-to-many*.
+    3. Agregasi `"count"` dan `"sum"` di `SummaryData.py` pada data `1.200` baris membuat `total_premi` membengkak menjadi `Rp 13.664.650.000` (padahal di `produksi_polis.csv` `Rp 477.550.000`), `jumlah_polis` tercatat `1.120` (aslinya 41 baris / 38 nomor polis unik), dan `rasio_konversi` Makassar menjadi `1.024` (> 100%).
+
+---
+
+## 8. Pembersihan Duplikasi & Pemisahan Tanggung Jawab Skrip
+
+- **Permintaan:** Membersihkan duplikasi dan anomali data, lalu memastikan `CombinedData.py` tetap melakukan penggabungan detail tanpa agregasi sementara proses agregasi dilakukan di `SummaryData.py`.
+- **Perubahan yang diterapkan:**
+  - **[scripts/CombinedData.py](./scripts/CombinedData.py):**
+    - Menambahkan `normalize_marketing_name` (merapikan spasi, menghapus gelar `, S.E.`, menyeragamkan ke `.title()`), sehingga menjadi 14 marketing unik (`Budi Santoso` Jakarta Sudirman dan `Budi Santosa` Surabaya tetap terpisah).
+    - Membaca `nik_prospek` dengan `dtype={"nik_prospek": str}` agar 16 digit NIK tidak terpotong menjadi float.
+    - Melakukan deduplikasi `id_aktivitas` pada `effort_marketing.csv`.
+    - Tetap melakukan `full outer join` level detail tanpa agregasi awal, menyatukan `cabang` dengan `.combine_first(...)`, dan menggunakan `Path(__file__).resolve().parent` agar aman dijalankan dari direktori mana saja.
+  - **[scripts/SummaryData.py](./scripts/SummaryData.py):**
+    - Membaca [data/Joined_Data_By_Marketing.csv](./data/Joined_Data_By_Marketing.csv) (`dtype={"nik_prospek": str}`).
+    - Memisahkan agregasi per komponen sebelum digabung per `cabang`:
+      - Marketing aktif: `nunique("nama_marketing")`.
+      - Effort: deduplikasi berdasarkan `id_aktivitas`, lalu hitung `jumlah_aktivitas` dan `jumlah_prospek` (`nunique("nik_prospek")`).
+      - Polis: deduplikasi berdasarkan `["no_polis", "tanggal_transaksi", "produk", "premi"]` (terverifikasi `0` duplikat pada 4 kolom tersebut di `produksi_polis.csv`), lalu hitung `net_premi = sum(premi)` per `no_polis` untuk menangani 3 polis batal (`POL-2026-00002`, `POL-2026-00005`, `POL-2026-00037`) dan 1 polis premi `0` (`POL-2026-00004`). `jumlah_polis` menghitung polis aktif (`net_premi > 0`, total 34), dan `total_premi` menjumlahkan premi net.
+
+---
+
+## 9. Penjelasan Duplikasi `ACT-0002` di `Joined_Data_By_Marketing.csv`
+
+- **Pertanyaan:** Apakah munculnya `ACT-0002` lebih dari sekali di hasil join terjadi karena `outer join`?
+- **Kesimpulan:** Bukan karena `outer`-nya, melainkan karena kunci join hanya `nama_marketing` pada relasi *many-to-many* (pakai `inner`, `left`, atau `right` join pun tetap berulang). `Agus Pratama` memiliki 2 polis (`POL-2026-00012` dan `POL-2026-00011`) dan 31 aktivitas ($2 \times 31 = 62$ baris), sehingga `ACT-0002` muncul 2 kali karena dipasangkan dengan kedua polis tersebut.
+
+---
+
+## 10. Pemeriksaan Tipe Data & Penyeragaman Tanggal
+
+- **Pertanyaan:** Apakah tipe data setiap kolom sudah sesuai (termasuk pada CSV mentah) dan penyeragaman format tanggal ke tipe `date`?
+- **Hasil pengecekan & perbaikan:**
+  - `Branch_Summary.csv` sudah sesuai (`str`, `int64`, `float64`).
+  - CSV mentah tidak diubah manual; pembersihan dilakukan di kode Python.
+  - Di `effort_marketing.csv`, format `tanggal` bawaan bercampur antara `YYYY-MM-DD` dan `DD/MM/YYYY`. Ditambahkan fungsi `parse_mixed_date` di `CombinedData.py` yang mem-parsing `%Y-%m-%d` lalu `%d/%m/%Y` ke `datetime.date` (menghindari kesalahan tertukarnya hari dan bulan bila memakai `format="mixed", dayfirst=True`).
+  - Di `Joined_Data_By_Marketing.csv`, `premi` terbaca sebagai `float64` (`22450000.0`) karena `NaN` dari `outer join` pada marketing yang belum memiliki polis (`Yudi Permana`), dan `nik_prospek` harus tetap dibaca sebagai `str` (hindari *save* lewat Excel agar 16 digit NIK tidak terpotong).
+  - Sempat terjadi `PermissionError` saat menulis `Joined_Data_By_Marketing.csv` karena file sedang terbuka/terkunci di Excel.
+
+---
+
+## 11. Audit Akhir Tipe Data, Duplikasi, Anomali, Asumsi, & Agregasi
+
+- **Hasil audit menyeluruh:**
+  - Data sumber bersih dari nilai null (`0` null), seluruh `nik_prospek` valid 16 digit angka, dan seluruh kategori (`cabang`, `jenis_aktivitas`, `status_prospek`, `produk`) konsisten.
+  - Teridentifikasi sempat digunakannya `keep=False` pada `drop_duplicates(subset=["id_aktivitas"])` (`446` aktivitas) dan kondisi `Branch_Summary.csv` yang belum ter-update pasca-kunci Excel.
+  - User kemudian memperbarui baris deduplikasi `id_aktivitas` di `CombinedData.py` menjadi `keep="first"` (`453` aktivitas unik) dan menjalankan ulang kedua skrip.
+  - **Catatan kelengkapan dokumentasi:** [README.md](./README.md) baru mencatat 1 asumsi (`full outer join`) dan masih menyebut `group by sum` pada langkah 2; disarankan melengkapi seluruh asumsi (normalisasi nama, penyeragaman tanggal, `keep="first"`, definisi polis aktif `net_premi > 0`, definisi marketing aktif, dan rumus rasio konversi).
+
+---
+
+## 12. Status File Workspace Terakhir
+
+- [scripts/CombinedData.py](./scripts/CombinedData.py): Menormalisasi `nama_marketing`, `cabang`, dan tanggal (`parse_mixed_date`), melakukan deduplikasi `id_aktivitas` (`keep="first"`), serta menggabungkan kedua CSV dengan `full outer join` tanpa agregasi awal menjadi [data/Joined_Data_By_Marketing.csv](./data/Joined_Data_By_Marketing.csv) (`1.372` baris data, seluruh tanggal berformat `YYYY-MM-DD`, `nik_prospek` utuh 16 digit).
+- [scripts/SummaryData.py](./scripts/SummaryData.py): Membaca `data/Joined_Data_By_Marketing.csv`, melakukan deduplikasi baris effort & transaksi polis hasil join, menghitung metrik per `cabang` dan `rasio_konversi`, lalu menyimpan ke [data/Branch_Summary.csv](./data/Branch_Summary.csv) (`Bandung`, `Jakarta Sudirman`, `Makassar`, `Medan`, `Surabaya` dengan total `453` aktivitas, `161` prospek unik, `34` polis aktif, dan `Rp 477.550.000` total premi).
+- [README.md](./README.md): Berisi asumsi `full outer join`, langkah menjalankan `CombinedData.py` & `SummaryData.py`, serta referensi ke `CHAT_SUMMARY.md`.
